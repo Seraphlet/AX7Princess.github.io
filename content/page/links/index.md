@@ -1,5 +1,9 @@
 ---
-title: Links
+title: 友链
+slug: links
+type: friend
+friendGroups:
+  friends1: 友链
 links:
   - title: GitHub
     description: GitHub is the world's largest software development platform.

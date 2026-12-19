@@ -21,7 +21,7 @@ jobs:
     env:
       DART_SASS_VERSION: 1.97.1
       GO_VERSION: 1.25.5
-      HUGO_VERSION: 0.154.2
+      HUGO_VERSION: 0.162.1
       NODE_VERSION: 24.12.0
       TZ: Europe/Oslo
     steps:
@@ -54,7 +54,7 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: 'latest'
+          hugo-version: ${{ env.HUGO_VERSION }}
           extended: true
       - name: Verify installations
         run: |
@@ -64,7 +64,7 @@ jobs:
           echo "Node.js: $(node --version)"
       - name: Install Node.js dependencies
         run: |
-          [[ -f package-lock.json || -f npm-shrinkwrap.json ]] && npm ci || true
+          npm ci
       - name: Configure Git
         run: |
           git config core.quotepath false
@@ -83,6 +83,8 @@ jobs:
             --minify \
             --baseURL "${{ steps.pages.outputs.base_url }}/" \
             --cacheDir "${{ runner.temp }}/hugo_cache"
+      - name: Build Pagefind index
+        run: npx --no-install pagefind --site public --glob "**/*.html"
       - name: Cache save
         id: cache-save
         uses: actions/cache/save@v5

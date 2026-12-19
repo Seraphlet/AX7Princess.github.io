@@ -1,0 +1,9 @@
+{
+  "name": "noahanna-blog",
+  "private": true,
+  "scripts": {
+    "build": "hugo --gc --minify && pagefind --site public --glob **/*.html",
+    "preview": "hugo --baseURL http://127.0.0.1:1313/ && pagefind --site public --glob **/*.html && node scripts/preview.mjs"
+  },
+  "devDependencies": { "pagefind": "1.6.0" }
+}

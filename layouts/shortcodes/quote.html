@@ -1,0 +1,1 @@
+<blockquote>{{ .Inner | markdownify }}<footer>{{ .Get "author" }}{{ with .Get "source" }} · {{ with $.Get "url" }}<a href="{{ . }}">{{ $.Get "source" }}</a>{{ else }}{{ . }}{{ end }}{{ end }}</footer></blockquote>

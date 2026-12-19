@@ -1,0 +1,16 @@
+{{ define "main" }}
+<div class="section-heading"><h1>{{ .Title }}</h1></div>
+{{ $paths := slice }}
+{{ range .Site.Params.home_categories.content }}
+  {{ if eq .url $.Params.collection }}{{ $paths = .paths | default slice }}{{ end }}
+{{ end }}
+{{ $items := slice }}
+{{ range where .Site.RegularPages "Section" "in" .Site.MainSections }}
+  {{ $post := . }}
+  {{ range $paths }}
+    {{ if hasPrefix $post.Path . }}{{ $items = $items | append $post }}{{ break }}{{ end }}
+  {{ end }}
+{{ end }}
+{{ range sort $items "Date" "desc" }}{{ partial "card.html" . }}
+{{ else }}<p>暂无文章。</p>{{ end }}
+{{ end }}

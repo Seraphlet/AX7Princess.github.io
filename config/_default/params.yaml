@@ -1,0 +1,71 @@
+author: 男娘教主
+description: 不正经小猫娘
+mainSections: [post]
+banner: images/winter-placeholder.svg
+cover: images/winter-placeholder.svg
+avatar: avatar.png
+dateFormat: "2006-01-02"
+show_update_time: true
+menu:
+  - name: 首页
+    url: /
+  - name: 归档
+    url: /archives/
+  - name: 碎碎念
+    url: /moments/
+  - name: 友链
+    url: /links/
+  - name: 开往
+    url: https://seraphlet.online/
+social:
+  - name: github
+    url: https://github.com/Seraphlet
+ruri:
+  season: winter
+  brandMark: N.
+  tagline: 不正经小猫娘
+  homeEyebrow: NOAHANNA
+  homeHeading: [不正经小猫娘]
+  homeSource: ""
+  quotes: []
+  favicon: images/favicon.png
+  footerText: ""
+  heatmapExclude: /archives
+  images:
+    remoteSources: []
+footer:
+  since: "2020"
+  powered: true
+  count: true
+paginate:
+  post: 10
+  archive: 10
+rss:
+  limit: -1
+  showFullContent: true
+math:
+  katex:
+    enable: true
+waline:
+  enable: false
+  serverURL: ""
+  pageview: false
+player:
+  enable: false
+  audio: []
+article_copyright:
+  enable: true
+  content:
+    license: true
+    license_type: by-nc-sa
+home_categories:
+  enable: true
+  content:
+    - title: 技术笔记
+      url: /technical-notes/
+      cover: images/technical-placeholder.svg
+      paths: [/post/agent/, /post/agent-harness/, /post/engineering/, /post/hugo/, /post/langchain/, /post/langgraph/, /post/python/, /post/rag/, /post/web/]
+    - title: 生活随笔
+      url: /life-notes/
+      cover: images/life-placeholder.svg
+      paths: []

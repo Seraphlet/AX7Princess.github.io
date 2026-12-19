@@ -1,11 +1,9 @@
-# Change baseurl before deploy
 baseURL = "https://blog.noahanna.online/"
 title = "男娘教主"
-theme = "hugo-theme-stack"
-locale = "zh-cn"
+theme = "ruri"
 defaultContentLanguage = "zh"
+defaultContentLanguageInSubdir = false
 hasCJKLanguage = true
-paginate = 10
 
 [outputs]
-    home = ["HTML", "RSS", "JSON"]
+home = ["HTML", "RSS"]

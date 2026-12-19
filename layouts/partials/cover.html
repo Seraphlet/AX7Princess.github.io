@@ -1,0 +1,6 @@
+{{- $cover := .Params.cover -}}
+{{- if ne $cover false -}}
+  {{- if not $cover -}}{{- $cover = .Params.image | default .Site.Params.cover | default .Site.Params.banner -}}{{- end -}}
+  {{- if eq $cover true -}}{{- $cover = .Site.Params.banner -}}{{- end -}}
+{{- else -}}{{- $cover = "" -}}{{- end -}}
+{{- return $cover -}}

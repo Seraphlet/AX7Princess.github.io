@@ -1,12 +1,11 @@
-# Rename this file to languages.toml to enable multilingual support
 [zh]
-    label     = "简体中文"
-    direction = "ltr"
-    title     = "男娘教主"
-    weight    = 1
+label = "简体中文"
+locale = "zh-CN"
+title = "男娘教主"
+weight = 1
 
 [en]
-    label     = "English"
-    direction = "ltr"
-    title     = "NoahAnna"
-    weight    = 2
+label = "English"
+locale = "en"
+title = "NoahAnna"
+weight = 2
